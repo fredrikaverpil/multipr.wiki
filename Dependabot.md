@@ -1,5 +1,33 @@
 # Dependabot
 
+## Change from "weekly" to "monthly" interval
+
+```yml
+search:
+  github:
+    method: code
+    query: --owner myorg --filename CODEOWNERS "my-team"
+identify:
+  - name: Find daily interval
+    cmd: |
+      rg --hidden 'interval: weekly' -g dependabot.yml
+changes:
+  - name: Update dependabot schedule
+    cmd: sed -i 's/weekly/monthly/g' .github/dependabot.yml
+pr:
+  github:
+    branch: chore/dependabot-monthly-schedule
+    title: "ci(dependabot): update interval to monthly"
+    body: |
+      ## Update dependabot interval
+      ### Why?
+      - We are getting a lot of these dependabot PRs, and often!
+      ### What?
+      - Update schedule to monthly interval.
+      ### Notes
+      - This PR was generated with [multipr](https://github.com/fredrikaverpil/multipr)
+```
+
 ## Generate `dependabot.yml` based on found lockfile(s)
 
 ### Job yaml
