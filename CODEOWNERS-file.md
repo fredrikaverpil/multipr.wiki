@@ -1,8 +1,4 @@
-# `CODEOWNERS` file
-
 ## Change team
-
-### Job yaml
 
 ```yml
 search:
