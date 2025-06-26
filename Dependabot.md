@@ -1,5 +1,3 @@
-# Dependabot
-
 ## Change from "weekly" to "monthly" interval
 
 ```yml
