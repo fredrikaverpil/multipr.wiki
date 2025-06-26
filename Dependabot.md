@@ -1,4 +1,4 @@
-## Change from "weekly" to "monthly" interval
+## Change interval
 
 ```yml
 search:
